@@ -1,8 +1,6 @@
 # Mateus Moura
 
-I build AI agents. I'm co-founder and Head of AI at [BrickAI Labs](https://brickailabs.com) in Lisbon, where I lead the build of BrickAgents, our agent platform for clients.
-
-I came to this from customer success and music tech, so I care about what the person on the other end needs. My agents draft, a person approves, and a separate agent reviews the work before I call it done.
+I build AI agents. I'm co-founder and Head of AI at [BrickAI Labs](https://brickailabs.com), where I lead the build of BrickAgents, our agent platform for clients.
 
 Things worth a look:
 
